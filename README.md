@@ -62,7 +62,7 @@ A curated list of papers, code, competitions, and datasets for precipitation now
 
 **Pysteps: an open-source Python library for probabilistic precipitation nowcasting (v1.0)**
 
-* github: <https://github.com/pySTEPS/pysteps> ⭐ 596 | 🐛 79 | 🌐 Python | 📅 2026-11-28
+* github: <https://github.com/pySTEPS/pysteps> ⭐ 597 | 🐛 73 | 🌐 Python | 📅 2026-11-29
 * intro: Geoscientific Model Development (2019)
 * paper: <https://gmd.copernicus.org/articles/12/4185/2019/>
 
@@ -101,7 +101,7 @@ A curated list of papers, code, competitions, and datasets for precipitation now
 
 **Skilful precipitation nowcasting using deep generative models of radar**
 
-* github: <https://github.com/deepmind/deepmind-research/tree/master/nowcasting> ⭐ 15,313 | 🐛 360 | 🌐 Jupyter Notebook | 📅 2026-06-17, <https://github.com/openclimatefix/skillful_nowcasting> ⭐ 301 | 🐛 25 | 🌐 Python | 📅 2026-11-23
+* github: <https://github.com/deepmind/deepmind-research/tree/master/nowcasting> ⭐ 15,316 | 🐛 360 | 🌐 Jupyter Notebook | 📅 2026-06-17, <https://github.com/openclimatefix/skillful_nowcasting> ⭐ 301 | 🐛 25 | 🌐 Python | 📅 2026-11-23
 * intro: Nature (2021)
 * paper: <https://www.nature.com/articles/s41586-021-03854-z>
 
@@ -211,7 +211,7 @@ A curated list of papers, code, competitions, and datasets for precipitation now
 
 **Learning skillful medium-range global weather forecasting**
 
-* github: <https://github.com/google-deepmind/graphcast> ⭐ 7,764 | 🐛 82 | 🌐 Python | 📅 2026-09-04
+* github: <https://github.com/google-deepmind/graphcast> ⭐ 7,765 | 🐛 82 | 🌐 Python | 📅 2026-09-04
 * intro: Science (2023)
 * paper: <https://www.science.org/doi/10.1126/science.adi2336>
 
@@ -364,14 +364,14 @@ A curated list of papers, code, competitions, and datasets for precipitation now
 
 **The Python-ARM Radar Toolkit. A data model driven interactive toolkit for working with weather radar data.**
 
-* github: <https://github.com/ARM-DOE/pyart> ⭐ 612 | 🐛 25 | 🌐 Python | 📅 2026-11-23
+* github: <https://github.com/ARM-DOE/pyart> ⭐ 612 | 🐛 26 | 🌐 Python | 📅 2026-11-23
 * doc: <https://arm-doe.github.io/pyart/>
 
 ## wradlib
 
 **wradlib: An Open Source Library for Weather Radar Data Processing**
 
-* github: <https://github.com/wradlib/wradlib> ⭐ 323 | 🐛 11 | 🌐 Python | 📅 2026-11-25
+* github: <https://github.com/wradlib/wradlib> ⭐ 323 | 🐛 10 | 🌐 Python | 📅 2026-11-25
 * doc: <https://docs.wradlib.org/en/stable/>
 
 ## Cartopy
@@ -392,7 +392,7 @@ A curated list of papers, code, competitions, and datasets for precipitation now
 
 **Python and JavaScript bindings for calling the Earth Engine API.**
 
-* github: <https://github.com/google/earthengine-api> ⭐ 3,505 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-24
+* github: <https://github.com/google/earthengine-api> ⭐ 3,506 | 🐛 22 | 🌐 JavaScript | 📅 2026-11-24
 * doc: <https://earthengine.google.com/>
 
 ## OpenSTL
@@ -504,14 +504,14 @@ A curated list of papers, code, competitions, and datasets for precipitation now
 
 ## Awesome-Foundation-Models-for-Weather-and-Climate
 
-* github: <https://github.com/shengchaochen82/Awesome-Foundation-Models-for-Weather-and-Climate> ⭐ 300 | 🐛 0 | 📅 2025-02-03
+* github: <https://github.com/shengchaochen82/Awesome-Foundation-Models-for-Weather-and-Climate> ⭐ 301 | 🐛 0 | 📅 2025-02-03
 * intro: A Suvery about foundation models for weather and cliamte data understanding.
 
 ## Awesome Large Weather Models
 
-* github: <https://github.com/jaychempan/Awesome-LWMs> ⭐ 380 | 🐛 1 | 📅 2025-06-23
+* github: <https://github.com/jaychempan/Awesome-LWMs> ⭐ 381 | 🐛 1 | 📅 2025-06-23
 * intro: A Collection of Awesome Large Weather Models (LWMs) | AI for Earth (AI4Earth) | AI for Science (AI4Science)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

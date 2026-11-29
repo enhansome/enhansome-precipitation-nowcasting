@@ -73,11 +73,11 @@
                 "id": 140263418,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-28T21:03:37Z",
-                "open_issues": 79,
+                "last_commit": "2026-11-29T21:38:33Z",
+                "open_issues": 73,
                 "owner": "pySTEPS",
                 "repo": "pysteps",
-                "stars": 596,
+                "stars": 597,
                 "topics": [
                   "advection",
                   "ensemble-prediction",
@@ -176,7 +176,7 @@
                 "open_issues": 360,
                 "owner": "google-deepmind",
                 "repo": "deepmind-research",
-                "stars": 15313,
+                "stars": 15316,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:05:54.875Z"
@@ -344,7 +344,7 @@
                 "open_issues": 82,
                 "owner": "google-deepmind",
                 "repo": "weathernext",
-                "stars": 7764,
+                "stars": 7765,
                 "topics": [
                   "weather",
                   "weather-forecast"
@@ -553,7 +553,7 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-23T16:56:00Z",
-                "open_issues": 25,
+                "open_issues": 26,
                 "owner": "ARM-DOE",
                 "repo": "pyart",
                 "stars": 612,
@@ -587,7 +587,7 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T11:11:23Z",
-                "open_issues": 11,
+                "open_issues": 10,
                 "owner": "wradlib",
                 "repo": "wradlib",
                 "stars": 323,
@@ -695,7 +695,7 @@
                 "open_issues": 22,
                 "owner": "google",
                 "repo": "earthengine-api",
-                "stars": 3505,
+                "stars": 3506,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:05:54.875Z"
@@ -1035,7 +1035,7 @@
                 "open_issues": 0,
                 "owner": "shengchaochen82",
                 "repo": "Awesome-Foundation-Models-for-Weather-and-Climate",
-                "stars": 300,
+                "stars": 301,
                 "topics": [
                   "ai4earth",
                   "ai4science",
@@ -1084,7 +1084,7 @@
                 "open_issues": 1,
                 "owner": "jaychempan",
                 "repo": "Awesome-LWMs",
-                "stars": 380,
+                "stars": 381,
                 "topics": [
                   "ai-for-earth",
                   "ai-for-science",
@@ -1111,7 +1111,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:14:17.894Z",
+    "last_updated": "2026-11-29T22:15:38.782Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Precipitation Nowcasting papers and related resources.",
