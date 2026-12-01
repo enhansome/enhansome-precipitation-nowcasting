@@ -73,7 +73,7 @@
                 "id": 140263418,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-29T21:38:33Z",
+                "last_commit": "2026-11-30T23:38:46Z",
                 "open_issues": 73,
                 "owner": "pySTEPS",
                 "repo": "pysteps",
@@ -176,7 +176,7 @@
                 "open_issues": 360,
                 "owner": "google-deepmind",
                 "repo": "deepmind-research",
-                "stars": 15316,
+                "stars": 15319,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:05:54.875Z"
@@ -344,7 +344,7 @@
                 "open_issues": 82,
                 "owner": "google-deepmind",
                 "repo": "weathernext",
-                "stars": 7765,
+                "stars": 7766,
                 "topics": [
                   "weather",
                   "weather-forecast"
@@ -552,11 +552,11 @@
                 "id": 6248645,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-23T16:56:00Z",
-                "open_issues": 26,
+                "last_commit": "2026-11-30T20:21:51Z",
+                "open_issues": 25,
                 "owner": "ARM-DOE",
                 "repo": "pyart",
-                "stars": 612,
+                "stars": 613,
                 "topics": [
                   "data-visualization",
                   "pyart",
@@ -586,8 +586,8 @@
                 "id": 52089638,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T11:11:23Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-30T13:04:15Z",
+                "open_issues": 9,
                 "owner": "wradlib",
                 "repo": "wradlib",
                 "stars": 323,
@@ -691,7 +691,7 @@
                 "id": 34359697,
                 "language": "JavaScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T21:00:20Z",
+                "last_commit": "2026-11-30T23:14:08Z",
                 "open_issues": 22,
                 "owner": "google",
                 "repo": "earthengine-api",
@@ -762,8 +762,8 @@
                 "id": 782634112,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T23:22:36Z",
-                "open_issues": 63,
+                "last_commit": "2026-12-01T04:22:55Z",
+                "open_issues": 86,
                 "owner": "NVIDIA",
                 "repo": "earth2studio",
                 "stars": 1266,
@@ -1111,7 +1111,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:15:38.782Z",
+    "last_updated": "2026-12-01T06:04:49.934Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Precipitation Nowcasting papers and related resources.",
