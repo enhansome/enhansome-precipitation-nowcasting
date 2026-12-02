@@ -73,8 +73,8 @@
                 "id": 140263418,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-30T23:38:46Z",
-                "open_issues": 73,
+                "last_commit": "2026-12-02T13:04:58Z",
+                "open_issues": 79,
                 "owner": "pySTEPS",
                 "repo": "pysteps",
                 "stars": 597,
@@ -173,10 +173,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-06-17T13:51:27Z",
-                "open_issues": 360,
+                "open_issues": 359,
                 "owner": "google-deepmind",
                 "repo": "deepmind-research",
-                "stars": 15319,
+                "stars": 15328,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:05:54.875Z"
@@ -344,7 +344,7 @@
                 "open_issues": 82,
                 "owner": "google-deepmind",
                 "repo": "weathernext",
-                "stars": 7766,
+                "stars": 7768,
                 "topics": [
                   "weather",
                   "weather-forecast"
@@ -553,10 +553,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-30T20:21:51Z",
-                "open_issues": 25,
+                "open_issues": 31,
                 "owner": "ARM-DOE",
                 "repo": "pyart",
-                "stars": 613,
+                "stars": 614,
                 "topics": [
                   "data-visualization",
                   "pyart",
@@ -586,7 +586,7 @@
                 "id": 52089638,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T13:04:15Z",
+                "last_commit": "2026-12-01T13:18:01Z",
                 "open_issues": 9,
                 "owner": "wradlib",
                 "repo": "wradlib",
@@ -625,7 +625,7 @@
                 "id": 5282596,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-24T20:52:55Z",
+                "last_commit": "2026-12-02T01:20:58Z",
                 "open_issues": 331,
                 "owner": "SciTools",
                 "repo": "cartopy",
@@ -695,7 +695,7 @@
                 "open_issues": 22,
                 "owner": "google",
                 "repo": "earthengine-api",
-                "stars": 3506,
+                "stars": 3509,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:05:54.875Z"
@@ -723,7 +723,7 @@
                 "open_issues": 46,
                 "owner": "chengtan9907",
                 "repo": "OpenSTL",
-                "stars": 1166,
+                "stars": 1167,
                 "topics": [
                   "artificial-intelligence",
                   "attention-mechanism",
@@ -762,11 +762,11 @@
                 "id": 782634112,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T04:22:55Z",
-                "open_issues": 86,
+                "last_commit": "2026-12-02T00:28:57Z",
+                "open_issues": 87,
                 "owner": "NVIDIA",
                 "repo": "earth2studio",
-                "stars": 1266,
+                "stars": 1268,
                 "topics": [
                   "ai",
                   "climate-science",
@@ -973,7 +973,7 @@
                 "open_issues": 100,
                 "owner": "google-research",
                 "repo": "weatherbench2",
-                "stars": 651,
+                "stars": 652,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:05:54.875Z"
@@ -1084,7 +1084,7 @@
                 "open_issues": 1,
                 "owner": "jaychempan",
                 "repo": "Awesome-LWMs",
-                "stars": 381,
+                "stars": 382,
                 "topics": [
                   "ai-for-earth",
                   "ai-for-science",
@@ -1111,7 +1111,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:04:49.934Z",
+    "last_updated": "2026-12-02T13:14:23.941Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of Precipitation Nowcasting papers and related resources.",
